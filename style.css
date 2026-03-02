@@ -1,0 +1,89 @@
+*{
+               margin: 0%;
+               padding: 0%;
+               box-sizing: border-box;
+               text-decoration: none;
+}
+body{
+               width: 100%;
+               height: 100vh;
+               background-image: url(main.png);
+               background-size: cover;
+               display: flex;
+               justify-content: center;
+               align-items: center;
+               color: #fff;
+               font-family: sans-serif;
+}
+.box{
+               width: 450px;
+               background-color: black;
+               box-shadow: 0px 0px 5px 600px rgba(0, 0, 0, 0.5);
+               padding: 40px 30px;
+               margin: 10px;
+}
+.box h2{
+               text-align: center;
+               margin: 10px;
+               letter-spacing: 0.2px;
+               line-height: 26px;
+               text-transform: uppercase;
+               font-weight: 600;
+              font-size: 21px;
+}
+.inputs{
+               display: flex;
+               flex-direction: column;
+               margin-top: 25px;
+               margin-bottom: 15px;
+              
+}
+.inputs .email{
+               display: flex;
+               flex-direction: column;
+               width: 100%;
+               margin: 12px 0;
+}
+.inputs .password{
+               display: flex;
+               flex-direction: column;
+
+}
+
+.inputs label input{
+               padding: 15px;
+               margin: 6px 0;
+              background-color: rgb(38, 38, 38);
+               border: none;
+               color: #fff;
+               outline: none;
+               font-size: 14px;
+}
+
+.btn{
+               padding: 15px;
+               font-size: 14px;
+               font-weight: 600;
+               letter-spacing: 0.3px;
+               width: 100%;
+               border: none;
+               cursor: pointer;
+               color: #fff;
+               background-color: rgb(80, 91, 156);
+}
+.links{
+               display: flex;
+               justify-content: space-between;
+               align-items: center;
+               margin-top: 40px;
+               font-size: 15px;
+}
+.links a{
+               color: rgb(80, 91, 156);
+}
+
+@media screen and (max-width: 415px){
+               .box h2{
+                              font-size: 18px;
+               }
+}
